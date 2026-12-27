@@ -9,7 +9,7 @@ require_once __DIR__ . '/MobileMoney.php';
 require_once __DIR__ . '/CardPayment.php';
 require_once __DIR__ . '/CashPayment.php';
 require_once __DIR__ . '/BankTransfer.php';
-require_once __DIR__ . '/checkout.php';
+require_once __DIR__ . '/Checkout.php';
 
 $methods = [
     new MobileMoney(Network::MTN, '0241234567'),
